@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" width="640" height="460" role="img" aria-label="5-peer full-mesh topology diagram">
+  <style>
+    .edge {
+      stroke: #7d8590;
+      stroke-width: 1.5;
+      stroke-opacity: 0.75;
+      fill: none;
+    }
+    .arrow {
+      fill: #7d8590;
+      fill-opacity: 0.85;
+    }
+    .node-box {
+      fill: #f6f8fa;
+      stroke: #0969da;
+      stroke-width: 1.75;
+    }
+    .node-title {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 14px;
+      font-weight: 600;
+      fill: #1f2328;
+      text-anchor: middle;
+    }
+    .node-sub {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+      font-size: 11px;
+      fill: #59636e;
+      text-anchor: middle;
+    }
+    @media (prefers-color-scheme: dark) {
+      .node-box {
+        fill: #161b22;
+        stroke: #58a6ff;
+      }
+      .node-title {
+        fill: #e6edf3;
+      }
+      .node-sub {
+        fill: #8b949e;
+      }
+    }
+  </style>
+
+  <defs>
+    <marker id="arrow-end" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 1 2 L 9 5 L 1 8 z" class="arrow" />
+    </marker>
+    <marker id="arrow-start" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 9 2 L 1 5 L 9 8 z" class="arrow" />
+    </marker>
+  </defs>
+
+  <!-- 10 bidirectional edges of K5 -->
+  <g marker-start="url(#arrow-start)" marker-end="url(#arrow-end)">
+    <!-- Outer pentagon -->
+    <line x1="361" y1="105" x2="445" y2="166" class="edge" />
+    <line x1="476" y1="226" x2="433" y2="362" class="edge" />
+    <line x1="351" y1="392" x2="289" y2="392" class="edge" />
+    <line x1="207" y1="362" x2="164" y2="226" class="edge" />
+    <line x1="195" y1="166" x2="279" y2="105" class="edge" />
+
+    <!-- Inner star diagonals -->
+    <line x1="330" y1="105" x2="413" y2="362" class="edge" />
+    <line x1="310" y1="105" x2="227" y2="362" class="edge" />
+    <line x1="414" y1="196" x2="226" y2="196" class="edge" />
+    <line x1="445" y1="226" x2="258" y2="362" class="edge" />
+    <line x1="195" y1="226" x2="382" y2="362" class="edge" />
+  </g>
+
+  <!-- Peer 1 (Top) -->
+  <g transform="translate(320, 75)">
+    <rect x="-68" y="-26" width="136" height="52" rx="12" class="node-box" />
+    <text y="-4" class="node-title">Peer 1</text>
+    <text y="14" class="node-sub">Server + Client</text>
+  </g>
+
+  <!-- Peer 2 (Upper Right) -->
+  <g transform="translate(486, 196)">
+    <rect x="-68" y="-26" width="136" height="52" rx="12" class="node-box" />
+    <text y="-4" class="node-title">Peer 2</text>
+    <text y="14" class="node-sub">Server + Client</text>
+  </g>
+
+  <!-- Peer 3 (Lower Right) -->
+  <g transform="translate(423, 392)">
+    <rect x="-68" y="-26" width="136" height="52" rx="12" class="node-box" />
+    <text y="-4" class="node-title">Peer 3</text>
+    <text y="14" class="node-sub">Server + Client</text>
+  </g>
+
+  <!-- Peer 4 (Lower Left) -->
+  <g transform="translate(217, 392)">
+    <rect x="-68" y="-26" width="136" height="52" rx="12" class="node-box" />
+    <text y="-4" class="node-title">Peer 4</text>
+    <text y="14" class="node-sub">Server + Client</text>
+  </g>
+
+  <!-- Peer 5 (Upper Left) -->
+  <g transform="translate(154, 196)">
+    <rect x="-68" y="-26" width="136" height="52" rx="12" class="node-box" />
+    <text y="-4" class="node-title">Peer 5</text>
+    <text y="14" class="node-sub">Server + Client</text>
+  </g>
+</svg>
